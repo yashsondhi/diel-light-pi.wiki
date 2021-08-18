@@ -11,7 +11,7 @@ Available versions Raspberry Pi 3: Jesse : https://osf.io/47wu8/ : Files> Disk i
 
 Mac users
 
-* If you are using a mac, install [Apple Pi baker V2](https://www.tweaking4all.com/software/macosx-software/applepi-baker-v2/)if you are on a mac to clone the SD card from the disk image.(Link supplied)
+* If you are using a mac, install [Apple Pi baker V2](https://www.tweaking4all.com/software/macosx-software/applepi-baker-v2/) to clone the SD card from the disk image.(Link supplied)
 
 * Download the image file to your computer
 * Insert the memory card into the adapter/sd-card reader and connect it to your computer.
