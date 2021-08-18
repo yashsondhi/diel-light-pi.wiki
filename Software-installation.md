@@ -1,6 +1,13 @@
-Use the instructions below to set-up a custom SD Card with the software
+The instructions below to set-up a custom SD Card with the software 
+
 A working version of the activity detector software and operating system is available as a downloadable file. This file is a custom image file and needs to be written (copied) to SD card using a disk writing program.  
+
+***
+
 Available versions Raspberry Pi 3: Jesse : https://osf.io/47wu8/ : Files> Disk images>Pi3_V1.2.zip
+
+
+***
 
 Mac users
 
