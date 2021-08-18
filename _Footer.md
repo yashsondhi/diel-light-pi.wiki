@@ -1,0 +1,1 @@
+Disk images and more guides are available at: https://osf.io/8p5kw/
