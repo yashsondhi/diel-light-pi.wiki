@@ -1,0 +1,73 @@
+# Motion & diel-light-pi Setup on Debian (ARM64 Bookworm)
+
+This guide walks you through setting up **Motion** and the **diel-light-pi** repository on a Debian-based ARM64 system (e.g., Raspberry Pi running Bookworm).
+
+---
+
+## Update the System
+Update and upgrade all installed packages:
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+---
+
+##  Install Motion
+
+### 1. Download the Motion Package
+Download the `motion` package for **ARM64 Bookworm** from the official or trusted source.
+
+### 2. Install the Package with `gdebi`
+```bash
+sudo gdebi <motion-package>.deb
+```
+*Replace `<motion-package>.deb` with the actual filename.*
+
+### 3. Install Build Dependencies (Optional, for source builds)
+```bash
+sudo apt-get install libjpeg-dev libavcodec-dev libavformat-dev libmysqlclient-dev
+```
+Adjust the list based on your build requirements.
+
+---
+
+## 🔍 Verify the Camera
+- Ensure the USB or CSI camera is connected.
+- If not detected, unplug and reconnect it.
+
+### Test Motion with `libcamerify`
+```bash
+sudo libcamerify motion
+```
+- Motion should start.
+- Confirm the camera feed is visible.
+
+---
+
+## Set Up `diel-light-pi`
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/yashsondhi/diel-light-pi.git
+cd diel-light-pi
+```
+
+### 2. Install YAML Support
+```bash
+sudo apt-get install python3-yaml
+```
+> `pip install pyyaml` may not work on this platform, so use `apt`.
+
+---
+
+**You're Done!**
+- Motion is installed and tested.
+- `diel-light-pi` is cloned.
+- YAML dependencies are in place.
+
+You can now begin configuring and using the diel-light-pi scripts for light tracking and automation.
+
+---
+
+🛠 *Need help?* Open an issue on the GitHub repository or post to the relevant community forums.
