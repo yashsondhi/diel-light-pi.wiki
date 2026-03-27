@@ -7,14 +7,18 @@ This guide walks you through setting up **Motion** and the **diel-light-pi** rep
 ## Update the System
 Update and upgrade all installed packages:
 ```bash
-sudo apt-get update
-sudo apt-get upgrade
+sudo apt update && sudo apt upgrade -y 
 ```
 
 ---
 
 ##  Install Motion
 
+### Install Motion Package
+```bash
+sudo apt install motion -y
+```
+If this does not work, follow the steps below. Otherwise, continue to the next section.
 ### 1. Download the Motion Package
 Download the `motion` package for **ARM64 Bookworm** from the official or trusted source.
 
@@ -44,15 +48,24 @@ Adjust the list based on your build requirements.
 ---
 
 ## 🔍 Verify the Camera
-- Ensure the USB or CSI camera is connected.
-- If not detected, unplug and reconnect it.
-
-### Test Motion with `libcamerify`
+### Ensure the USB or CSI camera is connected.
 ```bash
-sudo libcamerify motion
+rpicam-still --list-camera
 ```
-- Motion should start.
+- If no camera is detected, unplug and reconnect it.
+- MAKE SURE TO TURN OFF THE PI BEFORE DISCONNECTING AND RECONNECTING
+
+### Test camera with `rpicam`
+```bash
+rpicam-still -t 0
+```
 - Confirm the camera feed is visible.
+- To stop, go back to the terminal and press CTRL+C to quit
+
+### Take an image with a 5 second preview
+```bash
+rpicam-still -t 5000 -o test.jpg
+```
 
 ---
 
