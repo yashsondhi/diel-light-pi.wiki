@@ -45,7 +45,7 @@
 
 4. Change the country to United States, langauge to American English, and timezone to Eastern. Check the "Use English language" and "Use US keyboard" boxes and press next.
 
-5. If not already created, create a user for the Pi. The username is "pi" and the password is "moths". And press OK if there is a popup
+5. If not already created, create a user for the Pi, and enter your preferred username and password. And press OK if there is a popup
 
 6. Skip the WiFi network selection and software update, and press restart.
 
