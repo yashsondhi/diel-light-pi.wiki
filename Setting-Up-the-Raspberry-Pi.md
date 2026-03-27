@@ -14,17 +14,17 @@
 
 1. Double click Raspberry Pi 5.
 
-2. Scroll down and click on "Raspberry Pi OS (other)
+2. Scroll down and click on "Raspberry Pi OS (other)"
 
 3. Scroll down and click on Raspberry Pi OS (Legacy, 64-bit) with a description that says "A port of Debian Bookworm..." and press next.
 
-4. Make sure your SD card is inserted, click on it (it should have around 30 GB), and press next.
+4. Make sure your SD card is inserted, click on it (it should have a few GB less than the stated amount on your SD card), and press next.
 
 5. Enter the Pi number with three digits. (Ex: Pi 1 would be 001)
 
 6. Choose Washington, D.C. as the capital and make sure that the time zone is America/New_York and the keyboard layout is "us".
 
-7. The username is "pi" and the password is "moths".
+7. Enter your preferred username and password. If working in a lab, consult your PI.
 
 8. Press skip customization and then "write", and then "I understand, Erase and Write".
 
@@ -45,7 +45,7 @@
 
 4. Change the country to United States, langauge to American English, and timezone to Eastern. Check the "Use English language" and "Use US keyboard" boxes and press next.
 
-5. If not already created, create a user for the Pi, and enter your preferred username and password. And press OK if there is a popup
+5. If not already created, create a user for the Pi, and enter your preferred username and password. If working in a lab, consult your PI. And press OK if there is a popup. 
 
 6. Skip the WiFi network selection and software update, and press restart.
 
@@ -53,3 +53,5 @@
 
 8. Change the Authentication to "Protected EAP (PEAP)", check the "No CA certificate is required" box, and enter your case id for the username and case password for the password.  
     - There should be a grey box that pops up in the top right saying that you've connected to Case Wireless. If not, repeat this step and ensure that you've entered your credentials correctly.
+
+Continue to the [software installation page](https://github.com/yashsondhi/diel-light-pi/wiki/Software-installation-(includes-motion)) to continue setting up diel-light-pi.
