@@ -86,6 +86,24 @@ sudo apt-get install python3-yaml
 
 ---
 
+### 3. Verify installation
+Go back to the terminal and make sure that you're in the "diel-light-pi" folder. If not, type
+```bash
+cd ..
+```
+until the text before the cursor is
+```bash 
+pi@raspberrypi:/
+```
+Then type 
+```bash
+cd home
+cd pi
+cd diel-light-pi
+ls
+```
+If nothing shows up underneath the command, try to redownload the library.
+
 **You're Done!**
 - Motion is installed and tested.
 - `diel-light-pi` is cloned.
