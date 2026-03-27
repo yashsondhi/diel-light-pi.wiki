@@ -55,3 +55,4 @@
     - There should be a grey box that pops up in the top right saying that you've connected to Case Wireless. If not, repeat this step and ensure that you've entered your credentials correctly.
 
 Continue to the [software installation page](https://github.com/yashsondhi/diel-light-pi/wiki/Software-installation-(includes-motion)) to continue setting up diel-light-pi.
+
