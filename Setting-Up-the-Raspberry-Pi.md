@@ -54,5 +54,6 @@
 8. Change the Authentication to "Protected EAP (PEAP)", check the "No CA certificate is required" box, and enter your case id for the username and case password for the password.  
     - There should be a grey box that pops up in the top right saying that you've connected to Case Wireless. If not, repeat this step and ensure that you've entered your credentials correctly.
 
+---
 Continue to the [software installation page](https://github.com/yashsondhi/diel-light-pi/wiki/Software-installation-(includes-motion)) to continue setting up diel-light-pi.
 
