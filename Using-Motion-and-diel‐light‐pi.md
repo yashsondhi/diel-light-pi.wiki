@@ -35,6 +35,8 @@ python gui_diel-light.py --run
 
 4. Keep interactive mode and auto start on. Click "Save Config File" and then click "Run Experiment" to start gathering photos. 
 
+5. To turn off the motion capture, in the terminal that pops up, type CTRL+C. To close the main terminal, close the diel-light-pi config application (grey box that popped up when you entered "--run" or type CTRL+C. The saved images should be in "/home/pi/diel-light-pi/<YOUR_FOLDER_NAME>/<TRIAL_NUMBER>", where <YOUR_FOLDER_NAME> is the output folder name you specified and <TRIAL_NUMBER> is the trial number.
+
 ### Editing config files
 Currently, the motion imaging system is set to save a photo within a "motion" with the greatest difference in pixels. A single motion has a maximum length of one minute, where there is continuous movement in the frame at all times. 
 
