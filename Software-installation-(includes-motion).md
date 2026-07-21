@@ -18,7 +18,7 @@ sudo apt update && sudo apt upgrade -y
 ```bash
 sudo apt install motion -y
 ```
-If this does not work, follow the steps below. Otherwise, continue to the next section.
+<u>If this does not work, follow the steps below. Otherwise, continue to the next section.</u>
 ### 1. Download the Motion Package
 Download the `motion` package for **ARM64 Bookworm** from the official or trusted source.
 
