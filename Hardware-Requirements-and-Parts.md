@@ -43,4 +43,9 @@ _As a note: the links below are just the ones that this lab has used. You can so
 - [(Virilos) Raspberry Pi 5 2GB Kit (Missing Arducam) ~$110](https://vilros.com/products/vilros-raspberry-pi-5-basic-starter-kit?variant=41114197688414)
   - The Virilos case doesn't really work with the Arducam cable as the hole is not centered on the connector
 
+**IR Floodlight**
+- The Arducam IR lights are dim, so using an IR floodlight usually makes nighttime images clearer. 
+- [(Amazon) IR Floodlight ~$28](https://a.co/d/0aOXjHkO)
+- [(Amazon) IR LED Ring 2x ~$13](https://a.co/d/01oboP0Z)
+
 
